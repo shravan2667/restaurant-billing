@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1789119904169,
+    "invoiceNumber": "INV-2026-1789119904169",
+    "date": "2026-09-11T09:45:04.169Z",
+    "orderType": "Dine-in",
+    "tableNumber": "N/A",
+    "items": [
+      {
+        "id": 2,
+        "name": "Paneer Biryani",
+        "price": 220,
+        "quantity": 1,
+        "total": 220
+      },
+      {
+        "id": 5,
+        "name": "Veg Fried Rice",
+        "price": 160,
+        "quantity": 1,
+        "total": 160
+      },
+      {
+        "id": 8,
+        "name": "Idly",
+        "price": 70,
+        "quantity": 1,
+        "total": 70
+      },
+      {
+        "id": 15,
+        "name": "Chicken Burger",
+        "price": 190,
+        "quantity": 2,
+        "total": 380
+      }
+    ],
+    "subtotal": 830,
+    "discount": 0,
+    "taxableAmount": 830,
+    "gst": 41.5,
+    "serviceCharge": 0,
+    "grandTotal": 871.5,
+    "paymentMethod": "Cash",
+    "amountReceived": 900,
+    "change": 28.5,
+    "status": "COMPLETED"
+  }
+]

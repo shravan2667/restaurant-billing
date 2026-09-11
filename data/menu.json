@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Biryani",
+    "category": "Biryani",
+    "description": "Aromatic basmati rice with spicy chicken.",
+    "price": 250,
+    "available": true,
+    "veg": false,
+    "popular": true
+  },
+  {
+    "id": 2,
+    "name": "Paneer Biryani",
+    "category": "Biryani",
+    "description": "Flavorful biryani with fresh paneer.",
+    "price": 220,
+    "available": true,
+    "veg": true,
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Chicken 65",
+    "category": "Starters",
+    "description": "Crispy spicy fried chicken.",
+    "price": 200,
+    "available": true,
+    "veg": false,
+    "popular": true
+  },
+  {
+    "id": 4,
+    "name": "Paneer Tikka",
+    "category": "Starters",
+    "description": "Grilled paneer with Indian spices.",
+    "price": 180,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 5,
+    "name": "Veg Fried Rice",
+    "category": "Rice",
+    "description": "Chinese-style vegetable fried rice.",
+    "price": 160,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 6,
+    "name": "Chicken Fried Rice",
+    "category": "Rice",
+    "description": "Fried rice with seasoned chicken.",
+    "price": 190,
+    "available": true,
+    "veg": false,
+    "popular": true
+  },
+  {
+    "id": 7,
+    "name": "Masala Dosa",
+    "category": "South Indian",
+    "description": "Crispy dosa served with potato masala.",
+    "price": 120,
+    "available": true,
+    "veg": true,
+    "popular": true
+  },
+  {
+    "id": 8,
+    "name": "Idly",
+    "category": "South Indian",
+    "description": "Soft steamed rice cakes.",
+    "price": 70,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 9,
+    "name": "Butter Naan",
+    "category": "Bread",
+    "description": "Soft naan topped with butter.",
+    "price": 60,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 10,
+    "name": "Chicken Curry",
+    "category": "Curries",
+    "description": "Traditional spicy chicken curry.",
+    "price": 230,
+    "available": true,
+    "veg": false,
+    "popular": true
+  },
+  {
+    "id": 11,
+    "name": "Paneer Butter Masala",
+    "category": "Curries",
+    "description": "Paneer in creamy tomato gravy.",
+    "price": 210,
+    "available": true,
+    "veg": true,
+    "popular": true
+  },
+  {
+    "id": 12,
+    "name": "Veg Manchurian",
+    "category": "Chinese",
+    "description": "Crispy vegetable balls in Manchurian sauce.",
+    "price": 170,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 13,
+    "name": "Chicken Noodles",
+    "category": "Chinese",
+    "description": "Stir-fried noodles with chicken.",
+    "price": 190,
+    "available": true,
+    "veg": false,
+    "popular": true
+  },
+  {
+    "id": 14,
+    "name": "Veg Burger",
+    "category": "Fast Food",
+    "description": "Loaded vegetable burger.",
+    "price": 150,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 15,
+    "name": "Chicken Burger",
+    "category": "Fast Food",
+    "description": "Juicy chicken burger with fresh vegetables.",
+    "price": 190,
+    "available": true,
+    "veg": false,
+    "popular": true
+  },
+  {
+    "id": 16,
+    "name": "French Fries",
+    "category": "Fast Food",
+    "description": "Crispy golden French fries.",
+    "price": 100,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 17,
+    "name": "Gulab Jamun",
+    "category": "Desserts",
+    "description": "Soft sweet dumplings in sugar syrup.",
+    "price": 80,
+    "available": true,
+    "veg": true,
+    "popular": true
+  },
+  {
+    "id": 18,
+    "name": "Ice Cream",
+    "category": "Desserts",
+    "description": "Creamy vanilla ice cream.",
+    "price": 90,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 19,
+    "name": "Fresh Lime Soda",
+    "category": "Beverages",
+    "description": "Refreshing lime soda.",
+    "price": 70,
+    "available": true,
+    "veg": true,
+    "popular": false
+  },
+  {
+    "id": 20,
+    "name": "Cold Coffee",
+    "category": "Beverages",
+    "description": "Chilled creamy coffee.",
+    "price": 120,
+    "available": true,
+    "veg": true,
+    "popular": true
+  }
+]
